@@ -986,3 +986,25 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* 遊戲畫面：鏡頭畫布不可把底部控制列擠出螢幕 */
+.game-stage {
+  min-height: 0;
+}
+
+/* 矮螢幕（例如 1280x720）：首頁縮緊，開始按鈕不必捲動就看得到 */
+@media (min-width: 769px) and (max-height: 900px) {
+  .home-container { padding: 12px 20px 14px; gap: 12px; }
+  .home-hero { padding: 14px 24px; gap: 24px; }
+  .hero-img-wrap { width: 140px; height: 140px; }
+  .hero-info { gap: 4px; }
+  .hero-title { font-size: 1.8rem; }
+  .hero-instruction-box { margin-top: 2px; padding: 6px 14px; font-size: 0.9rem; line-height: 1.4; }
+  .section-heading { font-size: 1.15rem; margin-top: 0; }
+  .mode-card { padding: 12px 20px; gap: 6px; }
+  .mode-card-icon { font-size: 1.8rem; line-height: 1.2; }
+  .count-setting-bar { padding: 8px 20px; }
+  .home-action-row { margin-top: 0; }
+  .btn-start-primary { padding: 12px 28px; }
+  .btn-secondary { padding: 10px 20px; }
+}
